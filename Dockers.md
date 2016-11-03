@@ -7,7 +7,7 @@ Dockers in river.sweethope.life
     docker run -d --restart always --name redis redis
 
 ## Tikva
-    docker run -d --name tikva --link mongo --link redis --workdir /opt/tikva tikva-node npm start
+    docker run -d --name tikva --link mongo --link redis --workdir /opt/tikva -e MODE=linz tikva-node npm start
 
 ## Nginx
     docker run -d --name nginx -v /home/core/nginx/conf.d:/etc/nginx/conf.d --link tikva -p 80:80 -p 443:443 nginx
