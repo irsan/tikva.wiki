@@ -20,4 +20,4 @@ Welcome to Tikva
 
 5, Write <MODE>/properties into vault, for example, MODE=tikva
 
-    docker-compose exec vault vault write tikva/properties slackTokenTikva=<Slack Token for Tikva> expressSessionSecret=<Express Session Secret>
+    docker-compose exec vault vault write tikva/properties expressSessionSecret=<...> slackAccessToken=<..> slackVerificationToken=<..> slackTokenTikva=<..>
