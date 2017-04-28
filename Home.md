@@ -8,3 +8,7 @@ Welcome to Tikva
 2 Run vault init
 
     docker-compose exec vault vault init
+
+3 Vault mount according to the MODE of the server, for example, MODE=tikva
+
+    docker-compose exec vault mount -path=tikva
